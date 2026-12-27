@@ -4,7 +4,7 @@
 > Quy ước: `[ ]` chưa làm · `[~]` đang làm · `[x]` xong.
 > Cập nhật file này **mỗi khi** một mục thay đổi trạng thái.
 
-Cập nhật lần cuối: 2026-06-27 (security fix — chặn leo thang quyền token share; merge fix F-03 rate-limit, giữ `trust proxy` mặc định bật)
+Cập nhật lần cuối: 2026-12-27 (UI: wider note column, 1200px)
 
 ---
 
@@ -182,7 +182,7 @@ Cập nhật lần cuối: 2026-06-27 (security fix — chặn leo thang quyền
 - [x] M18.1 CSS design tokens theo app.css 1.12.7 (§19): accent HSL 258/88%/66% + accent-1/-2
       công thức light/dark, color-base ramp đúng giá trị, extended colors + `-rgb`, semantic
       tokens (`--background-*`, `--text-*`, `--interactive-*`), heading 1.618/1.462/1.318/
-      1.188/1.076/1em + letter-spacing, `--bold-modifier: 200`, `--file-line-width: 700px`,
+      1.188/1.076/1em + letter-spacing, `--bold-modifier: 200`, `--file-line-width: 1200px`,
       callout slots RGB triplet (§21); giữ alias var cũ cho component hiện hữu
 - [x] M18.2 DOM classes chuẩn (§20): root `markdown-source-view cm-s-obsidian mod-cm6
       is-live-preview is-readable-line-width`; line `HyperMD-header-1..6 / -list-line /
@@ -339,7 +339,7 @@ Cập nhật lần cuối: 2026-06-27 (security fix — chặn leo thang quyền
       Thêm state `htmlRenderedState` + effect `toggleHtmlRender` (giống callout fold) để biết block
       nào đang render → rendered thì `Decoration.replace` cả block (ẩn code + chèn iframe), collapsed
       thì chỉ chèn nút phía trên (code vẫn hiện). Full-width: content căn giữa cột `--file-line-width`
-      700px nên `.is-rendered` dùng `left:50% + translateX(-50%)` + width = `view.scrollDOM.clientWidth`
+      1200px nên `.is-rendered` dùng `left:50% + translateX(-50%)` + width = `view.scrollDOM.clientWidth`
       (JS, sync on resize) để trải hết bề rộng scroller. Verify CDP: iframe 992px khớp pane, code ẩn,
       toggle 2 chiều OK.
 
@@ -430,6 +430,8 @@ Cập nhật lần cuối: 2026-06-27 (security fix — chặn leo thang quyền
       `desktop/release`.
 
 ### Nhật ký tiến độ
+- 2026-12-27 (UI: wider note column, #18): raised `--file-line-width` from 700px to 1200px and
+  `.markdown-preview .preview-inner` from 750px to 1200px. Checked in Chromium at 390, 1200, 2200 and 3400px.
 - 2026-06-27 (security fix — leo thang quyền qua token share): `verifyToken()` (server/src/services/auth.ts)
   chỉ kiểm tra chữ ký nên **mọi** token ký bằng `auth.jwtSecret` đều được chấp nhận như phiên owner. Endpoint
   public `POST /public/shares/:id/unlock` ký unlock-cookie bằng cùng secret → người được chia sẻ (có mật khẩu

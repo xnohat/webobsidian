@@ -14,6 +14,8 @@ changes. The format is loosely based on [Keep a Changelog](https://keepachangelo
   `POST /api/files/copy` for recursive copy). *(PRD 0.9)*
 
 ### Changed
+- Notes now use up to 1200px of the pane instead of 700px (750px in the split preview,
+  folder view and shared pages), so wide tables have more room.
 - ⋯ **More options** menu rebuilt for parity with Obsidian Desktop: backlinks-in-document,
   open linked view, open in new window, add file property, in-note Find, export to PDF,
   reveal file in navigation, and per-file version history. *(PRD 0.8)*

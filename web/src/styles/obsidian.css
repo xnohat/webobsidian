@@ -24,7 +24,7 @@
   --h4-size: 1.188em; --h5-size: 1.076em; --h6-size: 1em;
   --h1-weight: 700; --h2-weight: 600; --h3-weight: 600;
   --h4-weight: 600; --h5-weight: 600; --h6-weight: 600;
-  --file-line-width: 700px;
+  --file-line-width: 1200px;
   --file-margins: 32px;
   --p-spacing: 1rem;
   --indent-size: 4;
@@ -582,7 +582,7 @@ body.wo-col-resizing .sidebar, body.wo-col-resizing .right-sidebar { transition:
 
 /* Reading view */
 .markdown-preview { flex: 1; overflow-y: auto; padding: 28px 24px 40vh; line-height: 1.6; color: var(--text-normal); }
-.markdown-preview .preview-inner { max-width: 750px; margin: 0 auto; }
+.markdown-preview .preview-inner { max-width: 1200px; margin: 0 auto; }
 .markdown-preview .inline-title { font-size: var(--h1-size); font-weight: var(--h1-weight); letter-spacing: -0.015em;
   line-height: var(--line-height-tight); margin: 0 0 0.5em; color: var(--text-normal); }
 .markdown-preview h1, .markdown-preview h2, .markdown-preview h3,
