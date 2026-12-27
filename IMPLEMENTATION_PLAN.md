@@ -182,7 +182,7 @@ Cập nhật lần cuối: 2026-12-27 (UI: wider note column, 1200px)
 - [x] M18.1 CSS design tokens theo app.css 1.12.7 (§19): accent HSL 258/88%/66% + accent-1/-2
       công thức light/dark, color-base ramp đúng giá trị, extended colors + `-rgb`, semantic
       tokens (`--background-*`, `--text-*`, `--interactive-*`), heading 1.618/1.462/1.318/
-      1.188/1.076/1em + letter-spacing, `--bold-modifier: 200`, `--file-line-width: 1200px`,
+      1.188/1.076/1em + letter-spacing, `--bold-modifier: 200`, `--file-line-width: 700px`,
       callout slots RGB triplet (§21); giữ alias var cũ cho component hiện hữu
 - [x] M18.2 DOM classes chuẩn (§20): root `markdown-source-view cm-s-obsidian mod-cm6
       is-live-preview is-readable-line-width`; line `HyperMD-header-1..6 / -list-line /
